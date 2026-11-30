@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -7,7 +7,77 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs" />
+    <Compile Include="obj\Debug\net10.0\ProductService.AssemblyInfo.cs" />
+    <Compile Include="obj\Debug\net10.0\ProductService.GlobalUsings.g.cs" />
+    <Compile Include="obj\Debug\net10.0\ProductService.MvcApplicationPartsAssemblyInfo.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\Debug\net10.0\appsettings.Development.json" />
+    <Content Include="bin\Debug\net10.0\appsettings.json" />
+    <Content Include="bin\Debug\net10.0\ProductService.deps.json" />
+    <Content Include="bin\Debug\net10.0\ProductService.runtimeconfig.json" />
+    <Content Include="bin\Debug\net10.0\ProductService.staticwebassets.endpoints.json" />
+    <Content Include="obj\Debug\net10.0\ProductService.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\net10.0\ProductService.sourcelink.json" />
+    <Content Include="obj\Debug\net10.0\rjsmcshtml.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjsmrazor.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rpswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.endpoints.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.references.upToDateCheck.txt" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.removed.txt" />
+    <Content Include="obj\ProductService.csproj.nuget.dgspec.json" />
+    <Content Include="obj\project.assets.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll" />
+    <None Include="bin\Debug\net10.0\Microsoft.OpenApi.dll" />
+    <None Include="bin\Debug\net10.0\ProductService.dll" />
+    <None Include="bin\Debug\net10.0\ProductService.exe" />
+    <None Include="bin\Debug\net10.0\ProductService.pdb" />
+    <None Include="obj\Debug\net10.0\apphost.exe" />
+    <None Include="obj\Debug\net10.0\ProductS.A0FC5512.Up2Date" />
+    <None Include="obj\Debug\net10.0\ProductService.AssemblyInfoInputs.cache" />
+    <None Include="obj\Debug\net10.0\ProductService.assets.cache" />
+    <None Include="obj\Debug\net10.0\ProductService.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\net10.0\ProductService.csproj.BuildWithSkipAnalyzers" />
+    <None Include="obj\Debug\net10.0\ProductService.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net10.0\ProductService.dll" />
+    <None Include="obj\Debug\net10.0\ProductService.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net10.0\ProductService.genruntimeconfig.cache" />
+    <None Include="obj\Debug\net10.0\ProductService.MvcApplicationPartsAssemblyInfo.cache" />
+    <None Include="obj\Debug\net10.0\ProductService.pdb" />
+    <None Include="obj\Debug\net10.0\refint\ProductService.dll" />
+    <None Include="obj\Debug\net10.0\ref\ProductService.dll" />
+    <None Include="obj\Debug\net10.0\staticwebassets.build.json.cache" />
+    <None Include="obj\Debug\net10.0\swae.build.ex.cache" />
+    <None Include="obj\ProductService.csproj.nuget.g.props" />
+    <None Include="obj\ProductService.csproj.nuget.g.targets" />
+    <None Include="obj\project.nuget.cache" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.21" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.21">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.21" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.21">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Scalar.AspNetCore" Version="3.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="DTO\" />
+    <Folder Include="obj\Debug\net10.0\staticwebassets\" />
+    <Folder Include="Repositories\" />
   </ItemGroup>
 
 </Project>
