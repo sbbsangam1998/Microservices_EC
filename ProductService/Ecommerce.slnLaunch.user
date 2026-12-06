@@ -11,6 +11,11 @@
         "Path": "ProductService\\ProductService.csproj",
         "Action": "Start",
         "DebugTarget": "http"
+      },
+      {
+        "Path": "GatewayService\\GatewayService.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
       }
     ]
   },

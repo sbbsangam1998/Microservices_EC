@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="GatewayService/GatewayService.csproj" Id="13f49c78-3ce3-4603-b827-bbdbf03449b8" />
   <Project Path="OrdersService/OrdersService.csproj" Id="ea1132fe-648d-4de9-8d25-7e196431b547" />
   <Project Path="ProductService/ProductService.csproj" />
 </Solution>

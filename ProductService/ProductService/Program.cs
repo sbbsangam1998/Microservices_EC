@@ -1,9 +1,6 @@
 
 using Microsoft.AspNetCore.Builder;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Hosting;
 using ProductService.Data;
 using ProductService.Repositories;
 
@@ -44,7 +41,7 @@ namespace ProductService
                 app.UseSwaggerUI();
 
             }
-
+            Console.WriteLine("Product Service is running on port 5205");
             //app.MapGet("/", () => "Hello world!");
 
             app.UseHttpsRedirection();

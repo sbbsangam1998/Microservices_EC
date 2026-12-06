@@ -29,6 +29,7 @@ namespace OrdersService
 
             var app = builder.Build();
 
+            Console.WriteLine("Product Service is running on port 5210");
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
             {
